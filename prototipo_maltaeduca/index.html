@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth" id="html-root" style="font-size: 16px;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaltaEduca RD - Nutrición Deportiva, Merienda Escolar & Recetas Criollas</title>
+  <meta name="description" content="Guía interactiva dominicana sobre nutrición activa juvenil, 20 recetas con Malta Morena, calculadoras de hidratación deportiva y costeo de raciones en RD$.">
+  <meta name="theme-color" content="#003882">
+
+  <!-- Open Graph / Redes Sociales (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maltaeduca-rd.netlify.app/">
+  <meta property="og:title" content="MaltaEduca RD - Nutrición Deportiva, Merienda Escolar & Recetas Criollas">
+  <meta property="og:description" content="Guía interactiva dominicana sobre nutrición activa juvenil, 20 recetas con Malta Morena, calculadoras de hidratación para ligas de béisbol y costeo de raciones en RD$.">
+  <meta property="og:image" content="https://maltaeduca-rd.netlify.app/assets/beisbol_juvenil_dominicano.webp">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://maltaeduca-rd.netlify.app/">
+  <meta name="twitter:title" content="MaltaEduca RD - Nutrición Deportiva, Merienda Escolar & Recetas Criollas">
+  <meta name="twitter:description" content="20 recetas criollas, calculadora de hidratación deportiva para ligas menores y costeo de meriendas en RD$.">
+  <meta name="twitter:image" content="https://maltaeduca-rd.netlify.app/assets/beisbol_juvenil_dominicano.webp">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            malta: {
+              azul: '#003882',
+              azulOscuro: '#002253',
+              azulNoche: '#06101e',
+              azulClaro: '#e0edff',
+              rojo: '#dc2626',
+              rojoOscuro: '#b91c1c',
+              dorado: '#f59e0b',
+              doradoClaro: '#fef3c7',
+              crema: '#fffbeb',
+              oscuro: '#002253'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Poppins', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap');
+    
+    .text-shadow {
+      text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+    }
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #f59e0b;
+      border-radius: 4px;
+    }
+    .phone-bezel {
+      border: 12px solid #292524;
+      border-radius: 46px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 0 2px #44403c;
+    }
+    .tablet-bezel {
+      border: 16px solid #292524;
+      border-radius: 36px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 0 2px #44403c;
+    }
+    .tts-active {
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.03); }
+    }
+    /* MODO OSCURO MALTAEDUCA (AZUL NOCHE ATLÉTICO) */
+    /* OVERRIDES DE ALTO CONTRASTE */
+    html.dark .text-malta-oscuro,
+    html.dark .text-[#002253] {
+      color: #ffffff !important;
+    }
+    html.dark .text-[#003882] {
+      color: #93c5fd !important;
+    }
+    html.dark .bg-slate-50,
+    html.dark .bg-stone-50,
+    html.dark .bg-blue-50/50,
+    html.dark .bg-blue-50/70,
+    html.dark .bg-blue-50/40 {
+      background-color: #0d1b2e !important;
+      border-color: #1e3a5f !important;
+      color: #f1f5f9 !important;
+    }
+    html.dark {
+      color-scheme: dark;
+    }
+    html.dark body {
+      background-color: #06101e !important;
+      color: #f1f5f9 !important;
+    }
+    html.dark #main-web-wrapper {
+      background-color: #06101e !important;
+    }
+    html.dark header,
+    html.dark .bg-white {
+      background-color: #0a192f !important;
+      color: #ffffff !important;
+      border-color: #162c4e !important;
+    }
+    html.dark .bg-slate-50,
+    html.dark .bg-stone-50 {
+      background-color: #071324 !important;
+      border-color: #162c4e !important;
+    }
+    html.dark .bg-slate-100 {
+      background-color: #0d223f !important;
+      border-color: #1e3a5f !important;
+    }
+    html.dark .text-slate-800,
+    html.dark .text-slate-900,
+    html.dark .text-malta-oscuro {
+      color: #f8fafc !important;
+    }
+    html.dark .text-slate-700,
+    html.dark .text-slate-600 {
+      color: #cbd5e1 !important;
+    }
+    html.dark .border-slate-200, 
+    html.dark .border-slate-100 {
+      border-color: #162c4e !important;
+    }
+    html.dark input, html.dark select, html.dark textarea {
+      background-color: #0a192f !important;
+      color: #ffffff !important;
+      border-color: #1e3a5f !important;
+    }
+  
+    /* BLINDAJE UNIVERSAL DE CONTRASTE AAA (MODO OSCURO) */
+    html.dark {
+      color-scheme: dark;
+    }
+    html.dark body,
+    html.dark #main-web-wrapper {
+      background-color: #071324 !important;
+      color: #f8fafc !important;
+    }
+    html.dark header {
+      background-color: #0d1f38 !important;
+      border-color: #1e3a5f !important;
+      color: #ffffff !important;
+    }
+    html.dark section.bg-white,
+    html.dark div.bg-white,
+    html.dark .bg-white {
+      background-color: #0d1f38 !important;
+      border-color: #1e3a5f !important;
+      color: #ffffff !important;
+    }
+    html.dark .bg-slate-50,
+    html.dark .bg-stone-50,
+    html.dark .bg-stone-100,
+    html.dark .bg-slate-100,
+    html.dark .bg-cortes-crema {
+      background-color: #0d1f38 !important;
+      border-color: #1e3a5f !important;
+      color: #f1f5f9 !important;
+    }
+    /* Cajas destacadas de recetas, tips, secretos y calculadoras en modal */
+    html.dark [class*="bg-amber-50"],
+    html.dark [class*="bg-amber-100"],
+    html.dark [class*="bg-blue-50"],
+    html.dark [class*="bg-blue-100"],
+    html.dark [class*="bg-red-50"] {
+      background-color: #0d1f38 !important;
+      border-color: #1e3a5f !important;
+      color: #f8fafc !important;
+    }
+    /* Títulos y textos oscuros forzados a blanco/gris brillante */
+    html.dark h1, html.dark h2, html.dark h3, html.dark h4, html.dark h5, html.dark h6 {
+      color: #ffffff !important;
+    }
+    html.dark .text-slate-900,
+    html.dark .text-stone-900,
+    html.dark .text-slate-800,
+    html.dark .text-stone-800,
+    html.dark .text-[#002253],
+    html.dark .text-[#003882] {
+      color: #ffffff !important;
+    }
+    html.dark .text-slate-700,
+    html.dark .text-stone-700,
+    html.dark .text-slate-600,
+    html.dark .text-stone-600,
+    html.dark .text-amber-900,
+    html.dark .text-amber-950 {
+      color: #cbd5e1 !important;
+    }
+    html.dark .border-slate-200, 
+    html.dark .border-slate-100,
+    html.dark .border-stone-200,
+    html.dark .border-stone-100 {
+      border-color: #1e3a5f !important;
+    }
+    html.dark input, html.dark select, html.dark textarea {
+      background-color: #0d1f38 !important;
+      color: #ffffff !important;
+      border-color: #1e3a5f !important;
+    }
+    /* FIN BLINDAJE */
+    
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+  <!-- BARRA DE DEMOSTRACIÓN MULTI-DISPOSITIVO & AVISO INDEPENDIENTE (SOLO VISIBLE EN ESCRITORIO) -->
+  <aside id="demo-device-bar" class="hidden lg:flex bg-stone-950 text-white text-xs px-4 sm:px-6 py-2 items-center justify-between border-b border-stone-800 sticky top-0 z-50 select-none shadow-md">
+    <div class="flex items-center gap-2 min-w-0 pr-4">
+      <span class="inline-block w-2 h-2 rounded-full bg-amber-400 flex-shrink-0 animate-pulse"></span>
+      <span class="text-stone-300 text-[11px] truncate">
+        <strong>MaltaEduca RD:</strong> Prototipo demostrativo independiente. Marcas citadas solo como referencia didáctica.
+      </span>
+    </div>
+
+    <!-- BOTONES DE CAMBIO DE DISPOSITIVO -->
+    <div class="flex items-center gap-3 flex-shrink-0">
+      <span id="label-demo-resolucion" class="text-[11px] font-mono text-amber-300 hidden xl:inline font-bold">100% Pantalla Completa</span>
+      <div class="flex items-center bg-stone-900 p-1 rounded-xl border border-stone-800 text-xs">
+        <button onclick="cambiarVistaDemo('mobile')" id="btn-demo-mobile" class="px-2.5 py-1 rounded-lg flex items-center gap-1.5 text-stone-300 hover:text-white transition-all font-medium text-[11px]">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          <span>Móvil (390px)</span>
+        </button>
+        <button onclick="cambiarVistaDemo('tablet')" id="btn-demo-tablet" class="px-2.5 py-1 rounded-lg flex items-center gap-1.5 text-stone-300 hover:text-white transition-all font-medium text-[11px]">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          <span>Tableta (768px)</span>
+        </button>
+        <button onclick="cambiarVistaDemo('desktop')" id="btn-demo-desktop" class="px-2.5 py-1 rounded-lg flex items-center gap-1.5 bg-amber-500 text-stone-950 font-bold transition-all shadow text-[11px]">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>Escritorio (100%)</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CONTENEDOR SIMULADOR (VISIBLE AL ACTIVAR MÓVIL O TABLETA) -->
+  <div id="simulador-stage" class="hidden flex-1 bg-[#140b05] items-center justify-center p-6 min-h-[calc(100vh-50px)] overflow-auto select-none">
+    <div id="simulador-frame-container" class="phone-bezel relative bg-black overflow-hidden flex flex-col shadow-2xl transition-all duration-300" style="width: 390px; height: 820px;">
+      
+      <!-- BARRA DE ESTADO SUPERIOR -->
+      <div id="simulador-phone-status-bar" class="w-full h-12 bg-black text-white px-6 flex items-center justify-between text-[11px] font-semibold select-none flex-shrink-0 z-30 border-b border-stone-800">
+        <span class="font-mono text-white/90 text-[11px] w-12">9:41</span>
+        <div class="w-28 h-6 bg-stone-950 rounded-full border border-stone-800 flex items-center justify-center gap-2 shadow-inner px-2">
+          <div class="w-2.5 h-2.5 rounded-full bg-stone-900 border border-stone-800 flex-shrink-0"></div>
+          <div class="w-8 h-1 rounded-full bg-stone-800 flex-shrink-0"></div>
+        </div>
+        <div class="flex items-center justify-end gap-1.5 text-white/90 text-[10px] w-12">
+          <div class="w-4 h-2 border border-white/80 rounded-sm p-0.5 flex items-center">
+            <div class="w-full h-full bg-white rounded-2xs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IFRAME QUE EMBEBE LA VISTA EXACTA -->
+      <iframe id="simulador-iframe" src="about:blank" class="w-full flex-1 bg-white border-0" title="MaltaEduca RD Vista Dispositivo"></iframe>
+
+      <!-- BARRA DE INICIO INFERIOR -->
+      <div id="simulador-phone-home-bar" class="w-full bg-black py-1.5 flex items-center justify-center flex-shrink-0 z-30">
+        <div class="w-28 h-1 bg-white/40 rounded-full"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENEDOR PRINCIPAL DE LA WEB -->
+  <div id="main-web-wrapper" class="flex-1 flex flex-col w-full">
+
+  <!-- AVISO INSTITUCIONAL DE TRANSPARENCIA -->
+  <div class="bg-[#002253] text-blue-100 text-xs py-2 px-4 border-b border-blue-900/80 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-red-600 text-white uppercase tracking-wide shadow-sm">
+          Prototipo Demostrativo
+        </span>
+        <span class="text-[11px] sm:text-xs">
+          Iniciativa independiente de software educativo y nutrición deportiva. No oficial ni afiliada formalmente a CND o Malta Morena.
+        </span>
+      </div>
+      <a href="#colaboracion" class="text-white hover:text-amber-300 font-semibold underline text-[11px] whitespace-nowrap">
+        Información de Diálogo Institucional &rarr;
+      </a>
+    </div>
+  </div>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <div class="bg-white border-b border-slate-200 shadow-sm sticky top-8 z-40">
+    <header class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#003882] via-[#0048aa] to-[#dc2626] flex items-center justify-center text-white shadow-md shadow-amber-900/20 group-hover:scale-105 transition-transform">
+            <span class="text-2xl font-black">⚡</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-display font-extrabold text-2xl tracking-tight text-[#002253] dark:text-white">MaltaEduca</span>
+              <span class="font-display font-bold text-xs uppercase px-1.5 py-0.5 rounded bg-malta-rojo text-white">RD</span>
+            </div>
+            <p class="text-[11px] font-semibold text-[#003882] dark:text-amber-300 tracking-wide uppercase font-bold">Energía Sana & Nutrición Deportiva</p>
+          </div>
+        </a>
+
+        <!-- Navegación Escritorio -->
+        <nav class="hidden lg:flex items-center gap-4 xl:gap-5 text-sm font-semibold text-slate-700">
+          <a href="#formatos" class="hover:text-malta-rojo transition-colors">Formatos</a>
+          <a href="#recetario" class="hover:text-malta-rojo transition-colors flex items-center gap-1.5">
+            <span>20 Recetas</span>
+            <span class="text-[10px] bg-blue-100 text-[#003882] font-bold px-1.5 py-0.5 rounded-full">Popular</span>
+          </a>
+          <a href="#calculadoras" class="hover:text-malta-rojo transition-colors">Calculadora</a>
+          <a href="#trivia" class="hover:text-malta-rojo transition-colors">Trivia</a>
+          
+          <!-- Centro de Accesibilidad & Confort Visual (Letra + Modo Oscuro) -->
+          <div class="flex items-center gap-1.5">
+            <!-- Selector de Tamaño de Letra -->
+            <div class="flex items-center gap-1 bg-blue-50 dark:bg-slate-800 p-1 rounded-xl border border-blue-200 dark:border-stone-700">
+              <button onclick="cambiarTamanoLetra(15)" id="btn-font-normal" class="px-2 py-0.5 rounded-lg text-xs font-bold bg-white text-slate-700 shadow-xs hover:bg-blue-100" title="Tamaño Normal">A</button>
+              <button onclick="cambiarTamanoLetra(17.5)" id="btn-font-grande" class="px-2 py-0.5 rounded-lg text-xs font-black bg-malta-rojo text-white" title="Tamaño Grande">A+</button>
+              <button onclick="cambiarTamanoLetra(20)" id="btn-font-extragrande" class="px-2 py-0.5 rounded-lg text-xs font-black bg-white text-slate-700 shadow-xs hover:bg-blue-100" title="Tamaño Extra Grande">A++</button>
+            </div>
+
+            <!-- Botón de Modo Oscuro / Modo Claro -->
+            <button onclick="toggleTemaOscuro()" id="btn-toggle-dark" class="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-100/60 dark:bg-stone-800 hover:bg-blue-100 dark:hover:bg-stone-700 border border-amber-200 dark:border-stone-700 text-[#002253] dark:text-blue-200 font-bold text-xs transition shadow-xs" title="Alternar Modo Claro / Modo Oscuro">
+              <span id="dark-icon">🌙</span>
+              <span id="dark-text" class="hidden md:inline">Oscuro</span>
+            </button>
+          </div>
+
+          <a href="#colaboracion" class="px-4 py-2 rounded-xl bg-malta-rojo hover:bg-malta-rojoOscuro text-white text-xs font-bold transition-all shadow-sm">
+            Contacto CND
+          </a>
+        </nav>
+
+        <!-- Botón Menú Móvil -->
+        <button onclick="toggleMenuMobile()" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+
+      </div>
+
+      <!-- MENÚ MÓVIL -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2.5 text-sm font-semibold text-slate-800 shadow-md">
+        <a href="#formatos" onclick="toggleMenuMobile()" class="block py-2 px-3 rounded-xl hover:bg-blue-50">Presentaciones de Malta Morena</a>
+        <a href="#recetario" onclick="toggleMenuMobile()" class="block py-2 px-3 rounded-xl hover:bg-blue-50">Explorar 20 Recetas con Malta</a>
+        <a href="#calculadoras" onclick="toggleMenuMobile()" class="block py-2 px-3 rounded-xl hover:bg-blue-50 text-[#002253] font-bold">⚡ Hidratación & Costeo de Meriendas</a>
+        <a href="#trivia" onclick="toggleMenuMobile()" class="block py-2 px-3 rounded-xl hover:bg-blue-50 text-[#002253] font-bold">🏆 Trivia & Certificado de Atleta</a>
+        <a href="#colaboracion" onclick="toggleMenuMobile()" class="block py-2 px-3 rounded-xl bg-amber-100 text-[#002253] font-bold">🤝 Diálogo Institucional</a>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION CON FOTO DE BÉISBOL JUVENIL -->
+  <section class="relative bg-gradient-to-br from-[#002868] via-[#003882] to-[#0a192f] text-white overflow-hidden py-16 sm:py-24 shadow-inner">
+    <div class="absolute inset-0 opacity-20 mix-blend-overlay bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+    
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-amber-300 text-xs font-bold tracking-wide">
+          <span>⚾ Tradición de Energía Desde 1949</span>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-white tracking-tight">
+          Sabor con Energía para el <span class="text-amber-400">Deporte</span> y la <span class="text-red-400">Familia</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          Guía interactiva dominicana sobre nutrición activa juvenil, merienda escolar balanceada y las recetas tradicionales con Malta Morena: desde la clásica malta con leche hasta batidas de avena para jóvenes atletas.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+          <button onclick="leerIntroMalta()" id="btn-tts-malta-intro" class="px-5 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-sm shadow-lg shadow-amber-900/40 hover:-translate-y-0.5 transition-all flex items-center gap-2">
+            <span id="icon-tts-malta-intro">🔊</span> Escuchar Explicación con Voz
+          </button>
+          <a href="#recetario" class="px-5 py-3.5 rounded-2xl bg-malta-rojo hover:bg-malta-rojoOscuro text-white font-bold text-sm shadow-lg shadow-red-900/40 hover:-translate-y-0.5 transition-all flex items-center gap-2">
+            <span>Explorar Recetario (15)</span>
+            <span>&darr;</span>
+          </a>
+          <a href="#calculadoras" class="px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/20 backdrop-blur-md hover:-translate-y-0.5 transition-all">
+            Calculadora Deportiva
+          </a>
+        </div>
+
+        <!-- Badges de valor nutricional -->
+        <div class="grid grid-cols-3 gap-3 pt-6 border-t border-white/10 text-center">
+          <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+            <span class="block text-xl font-black text-amber-400">100%</span>
+            <span class="text-[11px] text-slate-300 font-medium">Sin Alcohol</span>
+          </div>
+          <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+            <span class="block text-xl font-black text-amber-400">Complejo B</span>
+            <span class="text-[11px] text-slate-300 font-medium">B1, B2, B3, B6</span>
+          </div>
+          <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+            <span class="block text-xl font-black text-amber-400">Cebada</span>
+            <span class="text-[11px] text-slate-300 font-medium">Malteada Natural</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta Fotográfica de Béisbol Juvenil -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 bg-slate-800">
+          <img src="assets/beisbol_juvenil_dominicano.webp" alt="Jóvenes peloteros dominicanos disfrutando malta fría en el dugout" class="w-full h-80 object-cover" width="600" height="320" fetchpriority="high">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-6">
+            <span class="text-[10px] uppercase font-bold tracking-widest text-amber-400">Pasión Dominicana</span>
+            <h3 class="text-lg font-bold text-white mt-1">Hidratación y Energía en Playcitos Comunitarios</h3>
+            <p class="text-xs text-slate-200 mt-1">
+              Más de siete décadas acompañando a las ligas menores de béisbol y el recreo en las escuelas de todo el país.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN FORMATOS DE MALTA MORENA -->
+  <section id="formatos" class="scroll-mt-20 py-16 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold text-malta-rojo tracking-wider uppercase">Cervecería Nacional Dominicana</span>
+        <h2 class="font-display text-3xl font-bold text-malta-oscuro mt-1">
+          Las Presentaciones Tradicionales
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">
+          La base de cebada malteada que alimenta nuestras 20 recetas está disponible en los formatos que acompañan a cada ocasión.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Formato 1: Botella Retornable 7 oz -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 flex flex-col justify-between hover:border-[#003882] dark:hover:border-blue-400 hover:shadow-lg transition-all">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-[#003882] text-white flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+              🍼
+            </div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-base">Botella 7 oz (Pico Largo)</h3>
+            <span class="text-[11px] font-bold text-blue-600 dark:text-blue-300">El Clásico de Colmado</span>
+            <p class="text-xs text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+              La porción perfecta para la merienda escolar y el clásico vasito de malta con leche evaporada en la cocina casera.
+            </p>
+          </div>
+          <button onclick="filtrarPorTag('7 oz')" class="mt-4 text-xs font-bold text-blue-600 dark:text-blue-300 hover:text-red-500 flex items-center gap-1">
+            <span>Ver preparaciones</span> &rarr;
+          </button>
+        </div>
+
+        <!-- Formato 2: Lata 12 oz -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 flex flex-col justify-between hover:border-red-600 dark:hover:border-red-400 hover:shadow-lg transition-all">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+              🥫
+            </div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-base">Lata de Aluminio 12 oz</h3>
+            <span class="text-[11px] font-bold text-red-600 dark:text-red-400">Deporte & Playa</span>
+            <p class="text-xs text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+              Enfría al instante. Es el formato preferido en torneos deportivos escolares, paseos y frappés veraniegos.
+            </p>
+          </div>
+          <button onclick="filtrarPorTag('12 oz')" class="mt-4 text-xs font-bold text-red-600 dark:text-red-400 hover:text-red-500 flex items-center gap-1">
+            <span>Ver preparaciones</span> &rarr;
+          </button>
+        </div>
+
+        <!-- Formato 3: Botella PET 500 ml -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 flex flex-col justify-between hover:border-[#003882] dark:hover:border-blue-400 hover:shadow-lg transition-all">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-[#003882] text-white flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+              🏃
+            </div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-base">Envase PET 500 ml</h3>
+            <span class="text-[11px] font-bold text-blue-600 dark:text-blue-300">Prácticas & Béisbol</span>
+            <p class="text-xs text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+              Irrompible y con tapa rosca hermética para llevar en el bulto de entrenamiento de pelota, básquetbol o fútbol.
+            </p>
+          </div>
+          <button onclick="filtrarPorTag('PET')" class="mt-4 text-xs font-bold text-blue-600 dark:text-blue-300 hover:text-red-500 flex items-center gap-1">
+            <span>Ver preparaciones</span> &rarr;
+          </button>
+        </div>
+
+        <!-- Formato 4: Malta Morena Vainilla -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 flex flex-col justify-between hover:border-amber-500 dark:hover:border-amber-400 hover:shadow-lg transition-all">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+              🍦
+            </div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-base">Malta Morena Vainilla</h3>
+            <span class="text-[11px] font-bold text-amber-600 dark:text-amber-400">Repostería & Postres</span>
+            <p class="text-xs text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+              Con notas aromáticas ideales para ponches navideños familiares, pudines húmedos y flanes caseros.
+            </p>
+          </div>
+          <button onclick="filtrarPorTag('Vainilla')" class="mt-4 text-xs font-bold text-amber-600 dark:text-amber-300 hover:text-red-500 flex items-center gap-1">
+            <span>Ver preparaciones</span> &rarr;
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RECETARIO INTERACTIVO (15 RECETAS) -->
+  <main id="recetario" class="scroll-mt-20 py-16 max-w-6xl mx-auto px-4 sm:px-6 flex-1 w-full">
+    
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+      <div>
+        <span class="text-xs font-bold text-malta-rojo tracking-wider uppercase">Catálogo Nutricional y Gastronómico</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-malta-oscuro mt-1">
+          20 Recetas Criollas con Malta Morena
+        </h2>
+        <p class="text-sm text-slate-600 mt-1 max-w-xl">
+          Selecciona una receta para calcular ingredientes por porción, escuchar el paso a paso por voz y activar el temporizador de cocina o enfriado.
+        </p>
+      </div>
+
+      <!-- Filtros por categoría -->
+      <div class="flex flex-wrap gap-2 text-xs font-semibold" id="filtros">
+        <button onclick="filtrarRecetas('todas')" class="filtro-btn px-4 py-2 rounded-xl bg-malta-rojo text-white shadow-sm">Todas (<span id="count-todas">15</span>)</button>
+        <button onclick="filtrarRecetas('refrescos')" class="filtro-btn px-4 py-2 rounded-xl bg-white text-slate-700 hover:bg-slate-100 border border-slate-300">Refrescos Tradicionales</button>
+        <button onclick="filtrarRecetas('deporte')" class="filtro-btn px-4 py-2 rounded-xl bg-white text-slate-700 hover:bg-slate-100 border border-slate-300">Deporte & Energía Juvenil</button>
+        <button onclick="filtrarRecetas('postres')" class="filtro-btn px-4 py-2 rounded-xl bg-white text-slate-700 hover:bg-slate-100 border border-slate-300">Postres & Repostería</button>
+      </div>
+    </div>
+
+    <!-- Rejilla Dinámica de Recetas -->
+    <div id="lista-recetas" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Inyectado por JavaScript -->
+    </div>
+  </main>
+
+  <!-- CALCULADORAS: HIDRATACIÓN DEPORTIVA & COSTEO DE MERIENDA (RD$) -->
+  <section id="calculadoras" class="scroll-mt-20 py-16 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold text-malta-rojo tracking-wider uppercase">Herramientas Prácticas para Familias & Entrenadores</span>
+        <h2 class="font-display text-3xl font-bold text-malta-oscuro mt-1">
+          Calculadora Deportiva & Costeo de Merienda
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">
+          Calcula la hidratación energética para tus hijos en prácticas de béisbol o el costo por alumno de una merienda nutritiva en pesos dominicanos.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- PESTAÑA 1: CALCULADORA DE HIDRATACIÓN JUVENIL -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <span class="text-2xl">⚾</span>
+              <div>
+                <h3 class="font-bold text-lg text-slate-900">Planificador de Hidratación Deportiva</h3>
+                <p class="text-xs text-slate-500">Para prácticas de béisbol, baloncesto, fútbol o atletismo escolar</p>
+              </div>
+            </div>
+
+            <div class="space-y-4 my-6">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Disciplina Deportiva:</label>
+                <select id="deporte-select" onchange="calcularHidratacion()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#003882] bg-slate-50">
+                  <option value="beisbol">Béisbol / Sóftbol (Juego y Bateo bajo sol)</option>
+                  <option value="basket">Baloncesto / Voleibol (Intensidad en cancha)</option>
+                  <option value="futbol">Fútbol / Atletismo (Cardio continuo)</option>
+                  <option value="recreo">Recreo / Educación Física Escolar</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Duración de la Práctica:</label>
+                  <select id="duracion-select" onchange="calcularHidratacion()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#003882] bg-slate-50">
+                    <option value="45">45 Minutos</option>
+                    <option value="90" selected>90 Minutos (Práctica estándar)</option>
+                    <option value="120">2 Horas (Doble tanda)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Edad del Atleta:</label>
+                  <select id="edad-select" onchange="calcularHidratacion()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-[#003882] bg-slate-50">
+                    <option value="infantil">Infantil (7 a 11 años)</option>
+                    <option value="juvenil" selected>Juvenil (12 a 16 años)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resultado Hidratación -->
+            <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#002253] block mb-1">Recomendación Sugerida:</span>
+              <p id="res-hidratacion-texto" class="text-xs text-slate-700 leading-relaxed font-medium">
+                Consumir 500 ml de agua durante la práctica + 1 botella de Malta Morena (7 o 12 oz) bien fría al finalizar para reponer carbohidratos complejos y complejo vitamínico B.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
+            <span>⚡ Fuente natural de energía sin cafeína</span>
+            <span class="font-bold text-[#002253]">100% Sin Alcohol</span>
+          </div>
+        </div>
+
+        <!-- PESTAÑA 2: COSTEO DE MERIENDA ESCOLAR EN RD$ -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <span class="text-2xl">💰</span>
+              <div>
+                <h3 class="font-bold text-lg text-slate-900">Costeo de Merienda Escolar en RD$</h3>
+                <p class="text-xs text-slate-500">Presupuesto transparente para familias, directivas de padres y escuelas</p>
+              </div>
+            </div>
+
+            <div class="space-y-4 my-6">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Cantidad de Niños / Estudiantes:</label>
+                <div class="flex items-center gap-3">
+                  <input type="range" id="alumnos-range" min="1" max="50" value="5" oninput="calcularCosteoMerienda()" class="flex-1 accent-[#003882]">
+                  <span id="alumnos-val" class="font-bold text-sm bg-slate-100 px-3 py-1 rounded-lg border border-slate-300">5 raciones</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Formato de Malta:</label>
+                  <select id="formato-costo" onchange="calcularCosteoMerienda()" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-[#003882] bg-slate-50">
+                    <option value="35">Botella 7 oz (RD$ 35 aprox)</option>
+                    <option value="50">Lata 12 oz (RD$ 50 aprox)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Acompañante Nutritivo:</label>
+                  <select id="acomp-costo" onchange="calcularCosteoMerienda()" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-[#003882] bg-slate-50">
+                    <option value="25">Sándwich de Queso Criollo (RD$ 25)</option>
+                    <option value="15">Galletas de Avena / Leche (RD$ 15)</option>
+                    <option value="10">Guineo maduro fresco (RD$ 10)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Desglose de Costos en RD$ -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <div class="flex justify-between text-xs text-slate-600">
+                <span>Costo estimado por niño:</span>
+                <span id="costo-individual" class="font-bold text-slate-900">RD$ 60.00</span>
+              </div>
+              <div class="flex justify-between text-base font-extrabold text-malta-oscuro pt-2 border-t border-slate-200">
+                <span>Presupuesto Total Estimado:</span>
+                <span id="costo-total" class="text-malta-rojo">RD$ 300.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 text-[11px] text-slate-500">
+            * Valores de referencia promedio del mercado minorista dominicano en 2026.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRIVIA Y CERTIFICADO DE NUTRICIÓN DEPORTIVA -->
+  <section id="trivia" class="scroll-mt-20 py-16 bg-white border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center mb-8">
+        <span class="text-xs font-bold text-[#003882] tracking-wider uppercase font-bold">Evaluación Formativa</span>
+        <h2 class="font-display text-3xl font-bold text-malta-oscuro mt-1">
+          Trivia: Nutrición Deportiva y Malta Criolla
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">
+          Responde estas 5 preguntas formativas sobre la cebada malteada y el deporte juvenil para obtener tu Constancia de Promotor de Merienda Saludable.
+        </p>
+      </div>
+
+      <div class="bg-blue-50/40 rounded-3xl p-6 sm:p-8 border border-blue-200 shadow-sm" id="trivia-container">
+        
+        <div id="trivia-preguntas" class="space-y-6">
+          <!-- Pregunta 1 -->
+          <div class="pregunta-bloque">
+            <p class="font-bold text-sm text-slate-900 mb-2">1. ¿Qué ingrediente principal le otorga a Malta Morena su energía y color oscuro característico?</p>
+            <div class="space-y-2 text-xs">
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p1" value="0" class="accent-[#003882]">
+                <span>Colorante artificial de caramelo quemado</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p1" value="1" class="accent-[#003882]">
+                <span>Cebada malteada tostada y lúpulo natural</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Pregunta 2 -->
+          <div class="pregunta-bloque">
+            <p class="font-bold text-sm text-slate-900 mb-2">2. ¿Por qué Malta Morena es apta para niños y jóvenes atletas escolares?</p>
+            <div class="space-y-2 text-xs">
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p2" value="1" class="accent-[#003882]">
+                <span>Porque es 100% no alcohólica y está fortificada con complejo de vitaminas B</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p2" value="0" class="accent-[#003882]">
+                <span>Porque contiene cafeína y taurina estimulante</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Pregunta 3 -->
+          <div class="pregunta-bloque">
+            <p class="font-bold text-sm text-slate-900 mb-2">3. ¿Cuál es el secreto de la clásica "Malta con Leche" dominicana?</p>
+            <div class="space-y-2 text-xs">
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p3" value="1" class="accent-[#003882]">
+                <span>Mezclar la malta muy fría con leche evaporada o condensada y abundante hielo</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p3" value="0" class="accent-[#003882]">
+                <span>Hervir la malta en un caldero antes de enfriarla</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Pregunta 4 -->
+          <div class="pregunta-bloque">
+            <p class="font-bold text-sm text-slate-900 mb-2">4. ¿Desde qué año está Malta Morena presente en el mercado y los hogares de República Dominicana?</p>
+            <div class="space-y-2 text-xs">
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p4" value="0" class="accent-[#003882]">
+                <span>Desde 1995</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p4" value="1" class="accent-[#003882]">
+                <span>Desde 1949 (más de 75 años de tradición continua)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Pregunta 5 -->
+          <div class="pregunta-bloque">
+            <p class="font-bold text-sm text-slate-900 mb-2">5. ¿Cuál es el mejor momento para que un joven deportista consuma malta?</p>
+            <div class="space-y-2 text-xs">
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p5" value="1" class="accent-[#003882]">
+                <span>Como merienda pre-entrenamiento o tras el esfuerzo físico junto a agua para recuperar glucógeno</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-blue-100/50 cursor-pointer">
+                <input type="radio" name="p5" value="0" class="accent-[#003882]">
+                <span>Únicamente en ayunas sin agua</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 text-center">
+            <button onclick="calificarTrivia()" class="px-8 py-3.5 rounded-2xl bg-malta-rojo hover:bg-malta-rojoOscuro text-white font-bold text-sm shadow-md transition-all">
+              Evaluar Respuestas & Obtener Constancia
+            </button>
+          </div>
+        </div>
+
+        <!-- RESULTADO Y CONSTANCIA (Oculto inicialmente) -->
+        <div id="trivia-resultado" class="hidden text-center space-y-6">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto shadow-inner">
+            🏆
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-slate-900" id="resultado-titulo">¡Felicidades! Evaluación Superada</h3>
+            <p class="text-xs text-slate-600 mt-1" id="resultado-subtitulo">Has demostrado un conocimiento sólido sobre la nutrición con cebada malteada y hábitos saludables.</p>
+          </div>
+
+          <!-- Ficha de Constancia Simbólica -->
+          <div class="p-6 rounded-2xl border-2 border-dashed border-amber-300 bg-white text-left space-y-3">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#002253]">Constancia Simbólica de Aprendizaje</span>
+              <span class="text-[10px] font-bold text-slate-400">MaltaEduca RD</span>
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed">
+              Se certifica que el usuario completó satisfactoriamente el módulo interactivo de <strong>Nutrición Deportiva Juvenil y Tradición de Cebada Malteada</strong>.
+            </p>
+            <div class="flex justify-between items-end pt-2 text-[11px] text-slate-500">
+              <span>Emisión: Octubre 2026</span>
+              <span class="font-bold text-[#002253]">Cultura de Merienda Sana RD</span>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-3">
+            <button onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-[#00183b] text-white text-xs font-bold hover:bg-slate-800 transition-colors">
+              🖨️ Imprimir / Guardar PDF
+            </button>
+            <button onclick="reiniciarTrivia()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:bg-slate-100 transition-colors">
+              Repetir Trivia
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIÁLOGO INSTITUCIONAL Y TRANSPARENCIA -->
+  <section id="colaboracion" class="scroll-mt-20 py-16 bg-[#00183b] text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      
+      <div class="p-8 sm:p-10 rounded-3xl bg-slate-800/80 border border-slate-700 shadow-xl space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/30 text-white text-xs font-bold border border-red-500/40">
+          <span>🤝 Diálogo Institucional CND</span>
+        </div>
+
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+          Iniciativa Abierta para Apoyo al Deporte Escolar
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          <strong>MaltaEduca RD</strong> es un prototipo desarrollado a título personal por un programador dominicano independiente. Su propósito es demostrar cómo las herramientas digitales interactivas pueden enriquecer los programas de Responsabilidad Social Empresarial, ligas deportivas y torneos intercolegiales respaldados por <strong>Cervecería Nacional Dominicana</strong>.
+        </p>
+
+        <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-700 text-xs text-slate-300 space-y-1">
+          <p><strong>Declaración de Transparencia:</strong> Este proyecto no solicita fondos ni donaciones monetarias. Busca exclusivamente una reunión de 20 minutos con el equipo de Marca o Sostenibilidad de CND para mostrar la herramienta y validar si resulta de utilidad para sus programas comunitarios.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-4 rounded-xl bg-slate-700/40 border border-slate-600">
+            <span class="text-[10px] uppercase font-bold text-slate-400">Desarrollador Independiente</span>
+            <p class="font-bold text-sm text-white mt-0.5">Enmanuel Alejandro Domínguez</p>
+            <p class="text-xs text-amber-400 mt-0.5">+1 (829) 812-6583</p>
+            <p class="text-xs text-slate-300">enmandom@gmail.com</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-700/40 border border-slate-600">
+            <span class="text-[10px] uppercase font-bold text-slate-400">Canal Corporativo CND</span>
+            <p class="font-bold text-sm text-white mt-0.5">Institucional CND / AB InBev</p>
+            <p class="text-xs text-amber-400 mt-0.5">Institucional.CND@ab-inbev.com</p>
+            <p class="text-xs text-slate-300">Tel: (809) 487-3200 / Instagram: @maltamorenard</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL DE DETALLE DE RECETA -->
+  <div id="modal-receta" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto custom-scroll shadow-2xl border border-slate-200">
+      
+      <!-- Cabecera Modal con Imagen -->
+      <div class="relative h-56 sm:h-64 bg-slate-900">
+        <img id="modal-img" src="" alt="Receta" class="w-full h-full object-cover">
+        <button onclick="cerrarModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black transition-colors" aria-label="Cerrar">
+          &times;
+        </button>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-6">
+          <span id="modal-cat" class="text-[10px] uppercase font-bold tracking-wider text-amber-400">Categoría</span>
+          <h3 id="modal-titulo" class="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">Título</h3>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-6">
+        
+        <!-- Controles: Raciones y Botones de Acción -->
+        <div class="flex flex-wrap items-center justify-between gap-4 p-4 rounded-2xl bg-blue-50/80 border border-blue-200">
+          <div>
+            <span class="text-xs font-bold text-slate-700 block">Raciones Familiares:</span>
+            <div class="flex items-center gap-2 mt-1">
+              <button onclick="cambiarRaciones(-1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-sm hover:bg-slate-100">-</button>
+              <span id="modal-raciones" class="font-bold text-sm px-2 text-malta-oscuro">1</span>
+              <button onclick="cambiarRaciones(1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-sm hover:bg-slate-100">+</button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="leerPorVoz()" class="px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 flex items-center gap-1.5 shadow-sm">
+              <span id="tts-icon">🔊</span> <span>Escuchar Guía</span>
+            </button>
+            <button onclick="iniciarTemporizadorModal()" class="px-3.5 py-2 rounded-xl bg-malta-rojo text-white text-xs font-bold hover:bg-malta-rojoOscuro flex items-center gap-1.5 shadow-sm">
+              <span>⏱️</span> <span id="btn-timer-label">Temporizador</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Temporizador Activo en Modal -->
+        <div id="modal-timer-box" class="hidden p-4 rounded-2xl bg-red-50 border border-red-200 flex items-center justify-between">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-red-800" id="timer-desc">Control de Tiempo</span>
+            <p id="timer-display" class="font-mono text-2xl font-extrabold text-red-700">00:00</p>
+          </div>
+          <button onclick="detenerTemporizador()" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-red-600 text-white hover:bg-red-700">Detener</button>
+        </div>
+
+        <!-- Ingredientes -->
+        <div>
+          <h4 class="font-bold text-sm text-slate-900 uppercase tracking-wide mb-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-malta-rojo"></span> Ingredientes Proporcionales
+          </h4>
+          <ul id="modal-ingredientes" class="space-y-2 text-xs text-slate-700">
+            <!-- Inyectado por JS -->
+          </ul>
+        </div>
+
+        <!-- Pasos de Elaboración -->
+        <div>
+          <h4 class="font-bold text-sm text-slate-900 uppercase tracking-wide mb-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#003882]"></span> Modo de Preparación Paso a Paso
+          </h4>
+          <ol id="modal-pasos" class="space-y-2.5 text-xs text-slate-700 list-decimal list-inside">
+            <!-- Inyectado por JS -->
+          </ol>
+        </div>
+
+        <!-- Consejo Nutricional -->
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <span class="text-[10px] font-bold uppercase tracking-wider text-[#002253] block mb-1">💡 Consejo del Entrenador / Nutrición:</span>
+          <p id="modal-consejo" class="text-xs text-slate-600 leading-relaxed font-medium">
+            <!-- Inyectado por JS -->
+          </p>
+        </div>
+
+      </div>
+
+      <div class="p-4 border-t border-slate-100 bg-slate-50 flex justify-end">
+        <button onclick="cerrarModal()" class="px-5 py-2 rounded-xl bg-slate-800 text-white text-xs font-bold hover:bg-slate-900">
+          Entendido, cerrar
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 space-y-2">
+      <p class="font-semibold text-slate-700">MaltaEduca RD &copy; 2026 — Proyecto Educativo Independiente</p>
+      <p>Desarrollado para la promoción de la nutrición deportiva, hábitos saludables y cultura culinaria dominicana.</p>
+    </div>
+  
+    <!-- ================= CINTILLO INSTITUCIONAL DE PATROCINIO Y APOYO ================= -->
+    <div class="my-10 bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-700/80 shadow-2xl max-w-4xl mx-auto text-xs">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-800 pb-4 mb-4">
+        <div>
+          <span class="text-amber-400 font-bold uppercase tracking-wider text-[11px]">🌱 Iniciativa Social Abierta</span>
+          <h4 class="text-base sm:text-lg font-bold text-white mt-0.5">Espacio para Adopción y Auspicio Institucional RSE</h4>
+        </div>
+        <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-3 py-1 rounded-full font-semibold text-[11px]">Bienes Públicos Digitales</span>
+      </div>
+      <p class="text-slate-300 leading-relaxed mb-5">
+        Esta plataforma interactiva fue desarrollada de manera independiente por el programador dominicano <strong>Enmanuel Domínguez</strong> (autor de la app nativa <em>Gestura: Guía No Verbal</em> en Google Play Store). Está concebida para operar 100% libre de anuncios comerciales y de acceso gratuito para sectores comunitarios.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-200">
+        <div class="bg-slate-800/90 p-4 rounded-2xl border border-slate-700">
+          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1.5">🇩🇴 Donación / Patrocinio Local (RD)</span>
+          <div class="font-bold text-slate-100 text-sm">Banco Popular Dominicano</div>
+          <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-700/60">
+            <span class="font-mono text-emerald-400 font-bold text-sm bg-slate-900 px-2 py-0.5 rounded">Cta: 779640564</span>
+            <span class="text-xs text-slate-300">Enmanuel Domínguez</span>
+          </div>
+        </div>
+        <div class="bg-slate-800/90 p-4 rounded-2xl border border-slate-700 flex flex-col justify-between">
+          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1.5">🌐 Donación Internacional</span>
+          <a href="https://www.paypal.com/paypalme/enmandom" target="_blank" rel="noopener noreferrer" class="w-full bg-[#0070BA] hover:bg-[#005ea6] text-white font-bold py-2 px-3 rounded-xl text-center transition flex items-center justify-center gap-2 shadow">
+            <span>💳</span> <span>Aportar vía PayPal.Me</span>
+          </a>
+        </div>
+      </div>
+      <div class="mt-5 pt-3 border-t border-slate-800 flex flex-wrap justify-between items-center text-[11px] text-slate-400 gap-2">
+        <span>Contacto directo: <a href="mailto:enmandom@gmail.com" class="text-emerald-400 underline font-semibold">enmandom@gmail.com</a></span>
+        <a href="https://play.google.com/store/apps/details?id=com.enmanuelapps.gestura" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white underline font-medium">Ver credencial Gestura en Google Play →</a>
+      </div>
+    </div>
+
+  </footer>
+
+  </div><!-- FIN main-web-wrapper -->
+
+  <!-- SCRIPT Y CATÁLOGO DE 15 RECETAS -->
+  <script>
+    const catalogoMalta = [
+      {
+        id: 'receta-1',
+        titulo: 'Malta con Leche Dominicana Tradicional',
+        categoria: 'refrescos',
+        categoriaLabel: 'Clásico de Familia',
+        tiempoMinutos: 3,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/malta_con_leche_dominicana.webp',
+        productoClave: 'Malta Morena 7 oz + Leche Evaporada',
+        descripcion: 'La combinación insignia que ha acompañado a tres generaciones: la intensidad de la malta de cebada suavizada con leche evaporada bien fría.',
+        timerDesc: 'Enfriado y mezclado enérgico',
+        consejo: 'Vierte primero el hielo y la Malta Morena inclinando el vaso para evitar exceso de espuma, luego agrega la leche evaporada fría para un efecto degradé cremoso.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena bien fría', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Leche evaporada o entera muy fría', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Cubos de hielo picado', cantidad: 4, unidad: 'cubos' },
+          { nombre: 'Canela en polvo (opcional)', cantidad: 1, unidad: 'pizca' }
+        ],
+        pasos: [
+          'Llena un vaso alto con los cubos de hielo picado.',
+          'Vierte la botella de Malta Morena suavemente por el borde del vaso.',
+          'Añade la leche evaporada fría dejando que se combine naturalmente con la malta.',
+          'Revuelve con una cuchara larga y espolvorea una pizca de canela antes de servir.'
+        ]
+      },
+      {
+        id: 'receta-2',
+        titulo: 'Batida Matutina de Malta con Avena y Guineo',
+        categoria: 'deporte',
+        categoriaLabel: 'Desayuno Deportivo',
+        tiempoMinutos: 5,
+        dificultad: 'Fácil',
+        imagen: 'assets/batido_avena_malta.webp',
+        productoClave: 'Malta Morena + Avena en Hojuelas',
+        descripcion: 'Desayuno energético completo para jóvenes atletas y estudiantes: carbohidratos de absorción lenta, potasio del guineo y complejo vitamínico B.',
+        timerDesc: 'Licuado a alta velocidad',
+        consejo: 'Deja reposar las hojuelas de avena en la malta durante 3 minutos antes de licuar; así obtendrás una textura sedosa sin grumos.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'lata (12 oz)' },
+          { nombre: 'Avena integral en hojuelas', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Guineo maduro (banana)', cantidad: 1, unidad: 'unidad' },
+          { nombre: 'Extracto de vainilla', cantidad: 0.5, unidad: 'cucharadita' },
+          { nombre: 'Hielo en cubos', cantidad: 3, unidad: 'cubos' }
+        ],
+        pasos: [
+          'Coloca en la licuadora el guineo pelado troceado, la avena en hojuelas y la Malta Morena.',
+          'Agrega la vainilla y los cubos de hielo.',
+          'Licúa a velocidad media durante 45 segundos hasta homogeneizar.',
+          'Sirve de inmediato en jarra con pajilla para el desayuno o pre-entrenamiento.'
+        ]
+      },
+      {
+        id: 'receta-3',
+        titulo: 'Ponche Criollo de Malta sin Alcohol',
+        categoria: 'postres',
+        categoriaLabel: 'Tradición Festiva',
+        tiempoMinutos: 8,
+        dificultad: 'Fácil',
+        imagen: 'assets/ponche_malta_morena.webp',
+        productoClave: 'Malta Morena Vainilla + Leche Condensada',
+        descripcion: 'Versión familiar y apta para todas las edades del ponche festivo dominicano, aromatizado con nuez moscada y canela.',
+        timerDesc: 'Emulsión y enfriado',
+        consejo: 'Ralla la nuez moscada fresca directamente sobre la mezcla; el aceite esencial de la nuez potencia las notas acarameladas de la cebada malteada.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena (o Malta Vainilla)', cantidad: 2, unidad: 'botellas (7 oz)' },
+          { nombre: 'Leche condensada', cantidad: 0.5, unidad: 'lata' },
+          { nombre: 'Leche evaporada', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Nuez moscada recién rallada', cantidad: 0.25, unidad: 'cucharadita' },
+          { nombre: 'Astilla de canela entera', cantidad: 1, unidad: 'unidad' }
+        ],
+        pasos: [
+          'En un tazón o jarra grande mezcla la Malta Morena con la leche condensada y la leche evaporada.',
+          'Bate con batidor de mano durante 1 minuto hasta integrar completamente.',
+          'Agrega la nuez moscada rallada y una astilla de canela.',
+          'Refrigera por 30 minutos antes de servir en copas con hielo picado.'
+        ]
+      },
+      {
+        id: 'receta-4',
+        titulo: 'Frappé Caribeño de Malta con Caramelo',
+        categoria: 'refrescos',
+        categoriaLabel: 'Refresco Veraniego',
+        tiempoMinutos: 4,
+        dificultad: 'Fácil',
+        imagen: 'assets/frappe_malta_caribeno.webp',
+        productoClave: 'Malta Morena en Lata',
+        descripcion: 'Frappé granizado ultra refrescante para el clima cálido dominicano, coronado con crema batida y un toque dulce de caramelo.',
+        timerDesc: 'Triturado de hielo en licuadora',
+        consejo: 'Usa una lata de Malta Morena que haya estado en el congelador 20 minutos antes; el hielo no se derretirá tan rápido y el granizado quedará espeso.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena semi-congelada', cantidad: 1, unidad: 'lata (12 oz)' },
+          { nombre: 'Hielo picado', cantidad: 2, unidad: 'tazas' },
+          { nombre: 'Crema batida (chantilly)', cantidad: 2, unidad: 'cucharadas' },
+          { nombre: 'Sirope de caramelo', cantidad: 1, unidad: 'cucharada' }
+        ],
+        pasos: [
+          'Coloca el hielo picado y la Malta Morena en la licuadora.',
+          'Pulsa a intervalos cortos para triturar el hielo en textura frappé tipo nieve.',
+          'Vierte en un vaso alto.',
+          'Decora con crema batida, sirope de caramelo y sirve con sorbete ancho.'
+        ]
+      },
+      {
+        id: 'receta-5',
+        titulo: 'Smoothie Proteico de Malta y Mantequilla de Maní',
+        categoria: 'deporte',
+        categoriaLabel: 'Fuerza & Rendimiento',
+        tiempoMinutos: 5,
+        dificultad: 'Fácil',
+        imagen: 'assets/smoothie_malta_mani.webp',
+        productoClave: 'Malta Morena 12 oz',
+        descripcion: 'Bebida de recuperación muscular para atletas tras prácticas intensas en el terreno de juego, combinando proteína vegetal y cebada.',
+        timerDesc: 'Licuado cremoso',
+        consejo: 'Excelente opción 40 minutos después de entrenamientos intensos para reponer los depósitos de energía y evitar la fatiga muscular.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'lata (12 oz)' },
+          { nombre: 'Mantequilla de maní natural', cantidad: 2, unidad: 'cucharadas' },
+          { nombre: 'Leche entera o descremada', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Semillas de chía (opcional)', cantidad: 1, unidad: 'cucharadita' }
+        ],
+        pasos: [
+          'Agrega a la licuadora la Malta Morena, la leche y la mantequilla de maní.',
+          'Licúa a velocidad alta durante 1 minuto hasta disolver completamente la mantequilla de maní.',
+          'Incorpora las semillas de chía y mezcla suavemente.',
+          'Sirve frío en termo deportivo.'
+        ]
+      },
+      {
+        id: 'receta-6',
+        titulo: 'Malta con Limón Criollo y Menta',
+        categoria: 'refrescos',
+        categoriaLabel: 'Cítrico Refrescante',
+        tiempoMinutos: 3,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/malta_limon_menta.webp',
+        productoClave: 'Malta Morena 7 oz',
+        descripcion: 'El toque cítrico del limón criollo equilibra la dulzura de la cebada malteada, creando un digestivo refrescante.',
+        timerDesc: 'Macerado de menta y hielo',
+        consejo: 'Presiona las hojas de menta suavemente contra el fondo del vaso con una cuchara; no las rompas para que liberen su aceite sin amargar.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Jugo de limón agrio criollo', cantidad: 1, unidad: 'cucharada' },
+          { nombre: 'Hojas de menta o hierbabuena fresca', cantidad: 5, unidad: 'hojas' },
+          { nombre: 'Hielo abundante', cantidad: 4, unidad: 'cubos' }
+        ],
+        pasos: [
+          'En el fondo del vaso macera suavemente las hojas de menta con el jugo de limón.',
+          'Agrega abundante hielo hasta el tope.',
+          'Vierte la Malta Morena lentamente.',
+          'Remueve una sola vez y adorna con una rodaja de limón en el borde.'
+        ]
+      },
+      {
+        id: 'receta-7',
+        titulo: 'Heladitos Caseros de Malta en Vasito',
+        categoria: 'refrescos',
+        categoriaLabel: 'merienda tradicional',
+        tiempoMinutos: 10,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/heladitos_malta_vasito.webp',
+        productoClave: 'Malta Morena + Leche Condensada',
+        descripcion: 'Los clásicos heladitos congelados en vasitos plásticos con paletica de madera que alegran el recreo y las tardes calurosas.',
+        timerDesc: 'Congelado de 3 horas',
+        consejo: 'Añadir 2 cucharadas de leche condensada a la malta evita que el heladito quede como un bloque duro de hielo y le otorga cremosidad.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 2, unidad: 'botellas (7 oz)' },
+          { nombre: 'Leche condensada', cantidad: 3, unidad: 'cucharadas' },
+          { nombre: 'Esencia de vainilla', cantidad: 0.5, unidad: 'cucharadita' },
+          { nombre: 'Vasitos plásticos y paleticas', cantidad: 4, unidad: 'unidades' }
+        ],
+        pasos: [
+          'En un recipiente mezcla la Malta Morena con la leche condensada y la vainilla.',
+          'Vierte la preparación en 4 vasitos pequeños.',
+          'Lleva al congelador 40 minutos; inserta las paleticas de madera cuando empiece a cuajar.',
+          'Deja congelar durante 3 horas completas antes de desmoldar.'
+        ]
+      },
+      {
+        id: 'receta-8',
+        titulo: 'Bebida Hidratante de Cebada y Electrolitos',
+        categoria: 'deporte',
+        categoriaLabel: 'Rehidratación en Terreno',
+        tiempoMinutos: 4,
+        dificultad: 'Fácil',
+        imagen: 'assets/bebida_hidratante_cebada.webp',
+        productoClave: 'Malta Morena PET 500 ml',
+        descripcion: 'Preparación casera para rehidratación rápida en días calurosos de doble tanda deportiva: agua de coco natural y malta.',
+        timerDesc: 'Integración en termo',
+        consejo: 'El agua de coco aporta potasio natural y la malta carbohidratos de reposición inmediata, ideal para el intermedio de partidos.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Agua de coco natural fría', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Pizca de sal marina', cantidad: 1, unidad: 'pizca' },
+          { nombre: 'Hielo en cubos', cantidad: 4, unidad: 'cubos' }
+        ],
+        pasos: [
+          'En un termo deportivo mezcla el agua de coco natural con la Malta Morena.',
+          'Añade una pizca diminuta de sal para equilibrar los electrolitos.',
+          'Agrega cubos de hielo y agita suavemente antes de beber a sorbos regulares.'
+        ]
+      },
+      {
+        id: 'receta-9',
+        titulo: 'Pudín Húmedo de Malta y Cacao Dominicano',
+        categoria: 'postres',
+        categoriaLabel: 'Repostería Criolla',
+        tiempoMinutos: 40,
+        dificultad: 'Intermedia',
+        imagen: 'assets/pudin_malta_cacao.webp',
+        productoClave: 'Malta Morena 12 oz + Cacao en Polvo',
+        descripcion: 'Bizcocho denso y jugoso donde la cebada malteada aporta humedad profunda y un color bronceado espectacular a la masa con cacao.',
+        timerDesc: 'Horneado a 180°C',
+        consejo: 'No abras el horno durante los primeros 25 minutos; la efervescencia suave de la malta ayuda al levado uniforme del bizcocho.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena a temperatura ambiente', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Harina de trigo todo uso', cantidad: 1.5, unidad: 'tazas' },
+          { nombre: 'Cacao dominicano en polvo', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Mantequilla derretida', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Huevos frescos', cantidad: 2, unidad: 'unidades' },
+          { nombre: 'Azúcar morena', cantidad: 0.75, unidad: 'taza' }
+        ],
+        pasos: [
+          'Bate los huevos con el azúcar y la mantequilla derretida.',
+          'Tamiza la harina con el cacao e incorpóralos alternando con la Malta Morena.',
+          'Vierte en molde engrasado y enharinado.',
+          'Hornea a 180°C (350°F) durante 35 minutos hasta que un palillo salga limpio.'
+        ]
+      },
+      {
+        id: 'receta-10',
+        titulo: 'Galletitas Crujientes de Avena y Malta',
+        categoria: 'postres',
+        categoriaLabel: 'Merienda de Horno',
+        tiempoMinutos: 25,
+        dificultad: 'Fácil',
+        imagen: 'assets/galletitas_avena_malta.webp',
+        productoClave: 'Malta Morena reducida',
+        descripcion: 'Galletas caseras horneadas con avena en hojuelas, pasas y reducción de malta para lonchera escolar.',
+        timerDesc: 'Horneado dorado',
+        consejo: 'Reduce media taza de Malta Morena en un jarrito a fuego lento por 5 minutos antes de amasar; potenciará el sabor a caramelo de las galletas.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena reducida', cantidad: 0.25, unidad: 'taza' },
+          { nombre: 'Avena en hojuelas', cantidad: 1.5, unidad: 'tazas' },
+          { nombre: 'Harina de trigo', cantidad: 0.75, unidad: 'taza' },
+          { nombre: 'Mantequilla o aceite vegetal', cantidad: 0.3, unidad: 'taza' },
+          { nombre: 'Pasas morenas', cantidad: 0.25, unidad: 'taza' }
+        ],
+        pasos: [
+          'Mezcla la avena con la harina y las pasas en un tazón.',
+          'Agrega la mantequilla y la malta reducida hasta formar una masa compacta.',
+          'Forma bolitas con las manos y aplástalas sobre una bandeja con papel de horno.',
+          'Hornea a 175°C durante 15 minutos hasta que los bordes doren.'
+        ]
+      },
+      {
+        id: 'receta-11',
+        titulo: 'Flan Casero de Malta Caramelizada',
+        categoria: 'postres',
+        categoriaLabel: 'Postre de Domingo',
+        tiempoMinutos: 50,
+        dificultad: 'Intermedia',
+        imagen: 'assets/flan_malta_caramelo.webp',
+        productoClave: 'Malta Morena 7 oz',
+        descripcion: 'Textura suave y sedosa en baño de maría, donde el caramelo del molde se funde con la malta de cebada.',
+        timerDesc: 'Cocción en baño de maría',
+        consejo: 'Deja enfriar el flan completamente a temperatura ambiente antes de llevarlo a la nevera por 4 horas para que desmolde sin quebrarse.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Huevos enteros', cantidad: 4, unidad: 'unidades' },
+          { nombre: 'Leche condensada', cantidad: 1, unidad: 'lata' },
+          { nombre: 'Azúcar para el caramelo del molde', cantidad: 0.5, unidad: 'taza' }
+        ],
+        pasos: [
+          'Funde el azúcar en una flanera hasta obtener un caramelo dorado y cubre el fondo.',
+          'Licúa los huevos con la leche condensada y la Malta Morena.',
+          'Vierte la mezcla en la flanera caramelizada.',
+          'Cocina en baño de maría en horno o estufa durante 45 minutos.'
+        ]
+      },
+      {
+        id: 'receta-12',
+        titulo: 'Merengada Deportiva de Malta y Fresa',
+        categoria: 'deporte',
+        categoriaLabel: 'Energía Frutal',
+        tiempoMinutos: 4,
+        dificultad: 'Fácil',
+        imagen: 'assets/merengada_malta_fresa.webp',
+        productoClave: 'Malta Morena 12 oz',
+        descripcion: 'Deliciosa combinación de fresas frescas con Malta Morena y leche descremada, alta en antioxidantes y vitamina C.',
+        timerDesc: 'Batido espumoso',
+        consejo: 'Usa fresas de Constanza congeladas para lograr una consistencia espesa similar a un batido de helado sin añadir azúcares extras.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'lata (12 oz)' },
+          { nombre: 'Fresas congeladas', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Leche líquida', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Miel de abeja dominicana', cantidad: 1, unidad: 'cucharada' }
+        ],
+        pasos: [
+          'Coloca las fresas congeladas y la leche en la licuadora.',
+          'Licúa 30 segundos y luego incorpora la Malta Morena y la miel.',
+          'Bate a velocidad suave para no generar exceso de espuma.',
+          'Sirve en vaso escarchado con avena molida.'
+        ]
+      },
+      {
+        id: 'receta-13',
+        titulo: 'Gelatina Bicolor de Malta y Leche',
+        categoria: 'postres',
+        categoriaLabel: 'Cumpleaños Infantil',
+        tiempoMinutos: 20,
+        dificultad: 'Fácil',
+        imagen: 'assets/gelatina_bicolor_malta.webp',
+        productoClave: 'Malta Morena + Gelatina sin Sabor',
+        descripcion: 'Postre vistoso en capas bicolores: una capa oscura de malta acaramelada y una capa blanca cremosa de leche condensada.',
+        timerDesc: 'Cuajado en nevera (2 horas)',
+        consejo: 'Espera que la primera capa esté semi-cuajada antes de verter la segunda capa tibia para que no se mezclen los colores.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 1.5, unidad: 'tazas' },
+          { nombre: 'Gelatina sin sabor (grenetina)', cantidad: 2, unidad: 'sobres' },
+          { nombre: 'Leche evaporada', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Leche condensada', cantidad: 0.5, unidad: 'taza' }
+        ],
+        pasos: [
+          'Hidrata y disuelve un sobre de gelatina en la Malta Morena tibia; vierte en vasitos y refrigera 1 hora.',
+          'Disuelve el segundo sobre en la mezcla de leche evaporada y condensada.',
+          'Vierte con cuidado sobre la capa de malta cuajada.',
+          'Refrigera 2 horas adicionales hasta que esté firme.'
+        ]
+      },
+      {
+        id: 'receta-14',
+        titulo: 'Choco-Malta Espumosa Caliente',
+        categoria: 'refrescos',
+        categoriaLabel: 'Tardes Lluviosas',
+        tiempoMinutos: 6,
+        dificultad: 'Fácil',
+        imagen: 'assets/choco_malta_caliente.webp',
+        productoClave: 'Malta Morena + Chocolate en Polvo',
+        descripcion: 'Bebida reconfortante para días frescos o de lluvia en el campo: malta tibia aromatizada con cacao y canela.',
+        timerDesc: 'Calentado suave sin hervir',
+        consejo: 'No dejes que la malta hierva a borbotones; caliéntala a fuego suave para conservar sus vitaminas y aroma tostado.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Leche entera caliente', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Cacao en polvo dominicano', cantidad: 1.5, unidad: 'cucharadas' },
+          { nombre: 'Astilla de canela', cantidad: 1, unidad: 'unidad' }
+        ],
+        pasos: [
+          'En un jarrito calienta la leche con la astilla de canela y disuelve el cacao en polvo.',
+          'Agrega la Malta Morena y calienta a fuego medio durante 3 minutos sin que llegue a hervir.',
+          'Bate vigorosamente con un molinillo de madera para levantar espuma.',
+          'Sirve en taza de cerámica y retira la canela.'
+        ]
+      },
+      {
+        id: 'receta-15',
+        titulo: 'Batida de Malta con Lechosa (Papaya)',
+        categoria: 'deporte',
+        categoriaLabel: 'Digestión & Energía',
+        tiempoMinutos: 4,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/batida_malta_lechosa.webp',
+        productoClave: 'Malta Morena 7 oz',
+        descripcion: 'Combinación digestiva y rica en enzimas naturales: pulpa de lechosa madura batida con Malta Morena y hielo.',
+        timerDesc: 'Licuado suave',
+        consejo: 'La papaína natural de la lechosa ayuda a la digestión de las proteínas tras las comidas familiares dominicanas.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Lechosa madura en cubos', cantidad: 1.5, unidad: 'tazas' },
+          { nombre: 'Gotas de jugo de limón', cantidad: 0.5, unidad: 'cucharadita' },
+          { nombre: 'Cubos de hielo', cantidad: 3, unidad: 'cubos' }
+        ],
+        pasos: [
+          'Coloca los trozos de lechosa y el hielo en la licuadora con las gotas de limón.',
+          'Agrega la mitad de la Malta Morena y licúa a velocidad baja.',
+          'Incorpora el resto de la malta y remueve con una cuchara.',
+          'Sirve bien fría en vaso ancho.'
+        ]
+      }
+    
+      ,
+      {
+        id: 'receta-16',
+        titulo: 'Batida Refrescante de Malta con Chinola',
+        categoria: 'frias',
+        categoriaLabel: 'Cítrico & Energía',
+        tiempoMinutos: 5,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/malta_chinola.webp',
+        productoClave: 'Malta Morena & Pulpa de Chinola',
+        descripcion: 'El balance supremo entre la dulzura malteada y la acidez viva del maracuyá caribeño con hielo frappé.',
+        timerDesc: 'Licuado y colado rápido',
+        consejo: 'Cuela la pulpa de chinola para quitar las semillas duras antes de integrar con la malta; esto da un trago sedoso y refrescante.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena bien fría', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Pulpa de chinola fresca', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Cubos de hielo picado', cantidad: 1, unidad: 'taza' },
+          { nombre: 'Miel de abeja (opcional)', cantidad: 1, unidad: 'cucharadita' }
+        ],
+        pasos: [
+          'Licúa la pulpa de chinola con media taza de agua por 5 segundos para soltar el jugo sin romper las semillas negras.',
+          'Pasa por un colador metálico para obtener el jugo concentrado puro.',
+          'En un vaso alto con hielo picado, vierte el concentrado de chinola y completa con la Malta Morena espumosa.',
+          'Remueve con una cuchara larga y degusta al instante.'
+        ]
+      },
+      {
+        id: 'receta-17',
+        titulo: 'Panqueques Esponjosos con Malta Morena',
+        categoria: 'meriendas',
+        categoriaLabel: 'Desayuno Familiar',
+        tiempoMinutos: 15,
+        dificultad: 'Fácil',
+        imagen: 'assets/panqueques_malta.webp',
+        productoClave: 'Malta Morena & Harina de trigo',
+        descripcion: 'Panqueques dorados y aireados donde la malta reemplaza parte de la leche aportando notas tostadas de caramelo y cebada.',
+        timerDesc: 'Cocinar en sartén (2 min por lado)',
+        consejo: 'El gas natural y la malta le dan a la masa una esponjosidad única sin necesidad de añadir exceso de azúcar refinada.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 0.75, unidad: 'taza' },
+          { nombre: 'Leche fresca', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Harina de trigo todo uso', cantidad: 1.5, unidad: 'tazas' },
+          { nombre: 'Huevo batido', cantidad: 1, unidad: 'unidad' },
+          { nombre: 'Mantequilla derretida', cantidad: 2, unidad: 'cucharadas' },
+          { nombre: 'Polvo de hornear', cantidad: 1.5, unidad: 'cucharaditas' },
+          { nombre: 'Pizca de sal', cantidad: 1, unidad: 'pizca' }
+        ],
+        pasos: [
+          'En un tazón mezcla la harina, el polvo de hornear y la pizca de sal.',
+          'En otro tazón bate el huevo con la mantequilla derretida, la leche y la Malta Morena.',
+          'Une los ingredientes secos con los líquidos con un batidor de mano sin sobrebatir.',
+          'Calienta una sartén antiadherente con una gotita de mantequilla a fuego medio.',
+          'Vierte un cucharón de masa; cuando salgan burbujas en la superficie, voltea y cocina 1 minuto más hasta dorar.',
+          'Sirve calientes con queso blanco o fruta fresca.'
+        ]
+      },
+      {
+        id: 'receta-18',
+        titulo: 'Paletas Heladas de Malta con Guineo y Coco',
+        categoria: 'meriendas',
+        categoriaLabel: 'Paletas Caseras',
+        tiempoMinutos: 10,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/paletas_malta_guineo.webp',
+        productoClave: 'Malta Morena & Leche de Coco',
+        descripcion: 'Heladitos cremosos en vasito que combinan el poder energético de la malta con trocitos de guineo maduro y crema de coco.',
+        timerDesc: 'Congelar en freezer (3 horas)',
+        consejo: 'El puré de guineo maduro actúa como emulsionante natural y evita que las paletas queden duras como témpanos.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Guineo maduro majado', cantidad: 1, unidad: 'unidad' },
+          { nombre: 'Leche de coco espesa', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Vasitos plásticos de 4 oz y paleticas', cantidad: 4, unidad: 'unidades' }
+        ],
+        pasos: [
+          'En un recipiente mezcla el guineo maduro majado con la leche de coco.',
+          'Incorpora la Malta Morena poco a poco batiendo con un tenedor.',
+          'Vierte la mezcla en los vasitos plásticos.',
+          'Lleva al congelador por 45 minutos, coloca las paletas en el centro y congela por 3 horas completas.',
+          'Desmolda pasando los vasitos por agua corriente 3 segundos.'
+        ]
+      },
+      {
+        id: 'receta-19',
+        titulo: 'Glaseado Criollo de Malta Morena para Carnes al Caldero',
+        categoria: 'postres',
+        categoriaLabel: 'Cocina Salada Criolla',
+        tiempoMinutos: 20,
+        dificultad: 'Intermedia',
+        imagen: 'assets/glaseado_malta.webp',
+        productoClave: 'Malta Morena & Ajo Criollo',
+        descripcion: 'El truco de los grandes cocineros dominicanos: reducción espesa de Malta Morena con ajo majado, salsa de soya y ají gustoso para barnizar pollo o costillitas al caldero.',
+        timerDesc: 'Reducción en caldero (15 min)',
+        consejo: 'Añade la malta hacia el final de la cocción de la carne; sus azúcares caramelizan en minutos creando una costra dorada y brillante sin quemarse.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Salsa de soya (salsa china)', cantidad: 2, unidad: 'cucharadas' },
+          { nombre: 'Dientes de ajo majados', cantidad: 3, unidad: 'dientes' },
+          { nombre: 'Ají gustoso picadito fino', cantidad: 2, unidad: 'unidades' },
+          { nombre: 'Pizca de orégano seco', cantidad: 0.5, unidad: 'cucharadita' },
+          { nombre: 'Mantequilla', cantidad: 1, unidad: 'cucharada' }
+        ],
+        pasos: [
+          'En una cacerola saltea el ajo y el ají gustoso en la mantequilla durante 1 minuto a fuego medio.',
+          'Vierte la Malta Morena, la salsa china y el orégano seco.',
+          'Deja hervir a fuego medio-bajo durante 12 a 15 minutos hasta que reduzca a la mitad y adquiera consistencia de sirope espeso brillante.',
+          'Usa esta salsa para pintar el pollo dorado, chuletas o costillitas en los últimos 5 minutos de cocción.',
+          'Sirve con moro de habichuelas negras y plátanos maduros fritos.'
+        ]
+      },
+      {
+        id: 'receta-20',
+        titulo: 'Batida Criolla de Malta, Avena y Canela Granizada',
+        categoria: 'deporte',
+        categoriaLabel: 'Recuperación Deportiva',
+        tiempoMinutos: 5,
+        dificultad: 'Muy Fácil',
+        imagen: 'assets/batida_malta_avena.webp',
+        productoClave: 'Malta Morena & Avena entera',
+        descripcion: 'El batido clásico de los peloteros y atletas dominicanos tras el entrenamiento en el play: carbohidratos de malta, proteína vegetal de avena y canela digestiva.',
+        timerDesc: 'Licuado a alta potencia (90 seg)',
+        consejo: 'Licúa la avena primero con un chorrito de malta para pulverizar la fibra antes de añadir el resto del líquido con hielo.',
+        ingredientesBase: [
+          { nombre: 'Malta Morena fría', cantidad: 1, unidad: 'botella (7 oz)' },
+          { nombre: 'Avena en hojuelas', cantidad: 3, unidad: 'cucharadas' },
+          { nombre: 'Leche evaporada', cantidad: 0.5, unidad: 'taza' },
+          { nombre: 'Canela molida', cantidad: 0.5, unidad: 'cucharadita' },
+          { nombre: 'Hielo picado', cantidad: 1, unidad: 'taza' }
+        ],
+        pasos: [
+          'En la licuadora pon la avena con la mitad de la leche evaporada y bate 30 segundos.',
+          'Agrega la Malta Morena, el resto de la leche, la canela y el hielo picado.',
+          'Bate a velocidad alta durante 1 minuto hasta lograr una espuma densa y cuerpo espeso.',
+          'Sirve de inmediato en jarro frío con un toque extra de canela molida por encima.'
+        ]
+      }
+
+    ];
+
+    let recetaActiva = null;
+    let racionesActuales = 1;
+    let timerInterval = null;
+    let timerSegundosRestantes = 0;
+
+    // RENDERIZADO INICIAL
+    document.addEventListener('DOMContentLoaded', () => {
+      renderizarRecetas(catalogoMalta);
+      calcularCosteoMerienda();
+      calcularHidratacion();
+    });
+
+    function renderizarRecetas(recetas) {
+      const contenedor = document.getElementById('lista-recetas');
+      contenedor.innerHTML = '';
+
+      if (recetas.length === 0) {
+        contenedor.innerHTML = '<p class="col-span-3 text-center py-12 text-slate-500 text-sm">No se encontraron preparaciones con los filtros seleccionados.</p>';
+        return;
+      }
+
+      recetas.forEach(r => {
+        const tarjeta = document.createElement('div');
+        tarjeta.className = 'bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between group';
+        
+        tarjeta.innerHTML = `
+          <div>
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="${r.imagen}" alt="${r.titulo}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute top-3 left-3 bg-[#002253]/90 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-blue-400/30">
+                ${r.categoriaLabel}
+              </div>
+              <div class="absolute bottom-3 right-3 bg-white/90 backdrop-blur-md text-slate-800 text-[11px] font-bold px-2 py-0.5 rounded-lg shadow-sm">
+                ⏱️ ${r.tiempoMinutos} min
+              </div>
+            </div>
+
+            <div class="p-5">
+              <span class="text-[10px] font-bold text-malta-rojo uppercase tracking-wider block mb-1">${r.productoClave}</span>
+              <h3 class="font-display font-bold text-lg text-malta-oscuro leading-snug group-hover:text-malta-rojo transition-colors">${r.titulo}</h3>
+              <p class="text-xs text-slate-600 mt-2 line-clamp-2 leading-relaxed">${r.descripcion}</p>
+            </div>
+          </div>
+
+          <div class="p-5 pt-0">
+            <button onclick="abrirModal('${r.id}')" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-[#003882] hover:text-white border border-blue-200 text-[#003882] font-bold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+              <span>Ver Guía & Ingredientes</span> &rarr;
+            </button>
+          </div>
+        `;
+        contenedor.appendChild(tarjeta);
+      });
+    }
+
+    function filtrarRecetas(categoria) {
+      // Actualizar estilo botones
+      const botones = document.querySelectorAll('.filtro-btn');
+      botones.forEach(b => {
+        b.className = 'filtro-btn px-4 py-2 rounded-xl bg-white text-slate-700 hover:bg-slate-100 border border-slate-300';
+      });
+      event.target.className = 'filtro-btn px-4 py-2 rounded-xl bg-malta-rojo text-white shadow-sm';
+
+      if (categoria === 'todas') {
+        renderizarRecetas(catalogoMalta);
+      } else {
+        const filtradas = catalogoMalta.filter(r => r.categoria === categoria);
+        renderizarRecetas(filtradas);
+      }
+    }
+
+    function filtrarPorTag(tag) {
+      window.location.hash = '#recetario';
+      const filtradas = catalogoMalta.filter(r => 
+        r.productoClave.toLowerCase().includes(tag.toLowerCase()) || 
+        r.titulo.toLowerCase().includes(tag.toLowerCase())
+      );
+      renderizarRecetas(filtradas);
+    }
+
+    // MODAL
+    function abrirModal(id) {
+      recetaActiva = catalogoMalta.find(r => r.id === id);
+      if (!recetaActiva) return;
+
+      racionesActuales = 1;
+      document.getElementById('modal-raciones').innerText = racionesActuales;
+      document.getElementById('modal-titulo').innerText = recetaActiva.titulo;
+      document.getElementById('modal-cat').innerText = recetaActiva.categoriaLabel;
+      document.getElementById('modal-img').src = recetaActiva.imagen;
+      document.getElementById('modal-consejo').innerText = recetaActiva.consejo;
+      document.getElementById('timer-desc').innerText = recetaActiva.timerDesc;
+      document.getElementById('btn-timer-label').innerText = `${recetaActiva.tiempoMinutos} min Timer`;
+
+      detenerTemporizador();
+      actualizarIngredientesModal();
+
+      // Pasos
+      const pasosUl = document.getElementById('modal-pasos');
+      pasosUl.innerHTML = '';
+      recetaActiva.pasos.forEach(p => {
+        const li = document.createElement('li');
+        li.innerText = p;
+        pasosUl.appendChild(li);
+      });
+
+      document.getElementById('modal-receta').classList.remove('hidden');
+    }
+
+    function cerrarModal() {
+      document.getElementById('modal-receta').classList.add('hidden');
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      detenerTemporizador();
+    }
+
+    function cambiarRaciones(delta) {
+      const nueva = racionesActuales + delta;
+      if (nueva >= 1 && nueva <= 10) {
+        racionesActuales = nueva;
+        document.getElementById('modal-raciones').innerText = racionesActuales;
+        actualizarIngredientesModal();
+      }
+    }
+
+    function actualizarIngredientesModal() {
+      if (!recetaActiva) return;
+      const ingUl = document.getElementById('modal-ingredientes');
+      ingUl.innerHTML = '';
+
+      recetaActiva.ingredientesBase.forEach(ing => {
+        const cantidadAjustada = (ing.cantidad * racionesActuales).toFixed(1).replace('.0', '');
+        const li = document.createElement('li');
+        li.className = 'flex items-center justify-between py-1 border-b border-slate-100';
+        li.innerHTML = `
+          <span>${ing.nombre}</span>
+          <span class="font-bold text-[#002253]">${cantidadAjustada} ${ing.unidad}</span>
+        `;
+        ingUl.appendChild(li);
+      });
+    }
+
+    // NARRACIÓN POR VOZ (TTS)
+    function leerPorVoz() {
+      if (!('speechSynthesis' in window)) {
+        alert('Tu navegador no soporta lectura asistida por voz.');
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const texto = `Receta: ${recetaActiva.titulo}. Raciones: ${racionesActuales}. Ingredientes principales: ` +
+        recetaActiva.ingredientesBase.map(i => `${(i.cantidad * racionesActuales)} ${i.unidad} de ${i.nombre}`).join(', ') +
+        `. Pasos: ` + recetaActiva.pasos.join('. ') + `. Consejo del entrenador: ` + recetaActiva.consejo;
+
+      const mensaje = new SpeechSynthesisUtterance(texto);
+      mensaje.lang = 'es-DO';
+      mensaje.rate = 0.95;
+
+      const icono = document.getElementById('tts-icon');
+      icono.innerText = '⏸️';
+
+      mensaje.onend = () => {
+        icono.innerText = '🔊';
+      };
+
+      window.speechSynthesis.speak(mensaje);
+    }
+
+    // TEMPORIZADOR
+    function iniciarTemporizadorModal() {
+      if (!recetaActiva) return;
+      detenerTemporizador();
+
+      timerSegundosRestantes = recetaActiva.tiempoMinutos * 60;
+      document.getElementById('modal-timer-box').classList.remove('hidden');
+      actualizarDisplayTimer();
+
+      timerInterval = setInterval(() => {
+        timerSegundosRestantes--;
+        actualizarDisplayTimer();
+
+        if (timerSegundosRestantes <= 0) {
+          detenerTemporizador();
+          reproducirAlarma();
+          alert(`⏰ ¡Tiempo cumplido para: ${recetaActiva.titulo}!`);
+        }
+      }, 1000);
+    }
+
+    function detenerTemporizador() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      document.getElementById('modal-timer-box').classList.add('hidden');
+    }
+
+    function actualizarDisplayTimer() {
+      const min = Math.floor(timerSegundosRestantes / 60);
+      const seg = timerSegundosRestantes % 60;
+      document.getElementById('timer-display').innerText = 
+        `${min.toString().padStart(2, '0')}:${seg.toString().padStart(2, '0')}`;
+    }
+
+    function reproducirAlarma() {
+      try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(587.33, audioCtx.currentTime); // D5
+        osc.frequency.setValueAtTime(880, audioCtx.currentTime + 0.15); // A5
+        gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.6);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.6);
+      } catch(e) {
+        console.log('Audio no activado');
+      }
+    }
+
+    // CALCULADORAS
+    function calcularCosteoMerienda() {
+      const raciones = parseInt(document.getElementById('alumnos-range').value);
+      document.getElementById('alumnos-val').innerText = `${raciones} raciones`;
+
+      const costoMalta = parseFloat(document.getElementById('formato-costo').value);
+      const costoAcomp = parseFloat(document.getElementById('acomp-costo').value);
+
+      const individual = costoMalta + costoAcomp;
+      const total = individual * raciones;
+
+      document.getElementById('costo-individual').innerText = `RD$ ${individual.toFixed(2)}`;
+      document.getElementById('costo-total').innerText = `RD$ ${total.toFixed(2)}`;
+    }
+
+    function calcularHidratacion() {
+      const deporte = document.getElementById('deporte-select').value;
+      const duracion = parseInt(document.getElementById('duracion-select').value);
+      const edad = document.getElementById('edad-select').value;
+
+      let recomendacion = '';
+      if (deporte === 'beisbol') {
+        recomendacion = `En el play bajo el sol: Ingerir 200 ml de agua fresca cada 20 minutos de juego/bateo. Al culminar los ${duracion} minutos, tomar 1 Malta Morena fría para reponer carbohidratos complejos y vitaminas del complejo B.`;
+      } else if (deporte === 'basket') {
+        recomendacion = `En cancha: Hidratación continua con agua pura durante los tiempos muertos. Post-partido: 1 batido matutino o merienda de Malta Morena con avena para evitar calambres y reponer glucógeno.`;
+      } else if (deporte === 'futbol') {
+        recomendacion = `Cardio intenso (${duracion} min): Consumir electrolitos o agua de coco antes del partido y 1 botella de Malta Morena 15 minutos después de finalizar para acelerar la recuperación muscular.`;
+      } else {
+        recomendacion = `Recreo escolar: Agua fresca durante las actividades lúdicas y 1 botellita de Malta Morena (7 oz) acompañada de sándwich o fruta para una jornada escolar con energía sostenida.`;
+      }
+
+      document.getElementById('res-hidratacion-texto').innerText = recomendacion;
+    }
+
+    // TRIVIA
+    function calificarTrivia() {
+      const r1 = document.querySelector('input[name="p1"]:checked');
+      const r2 = document.querySelector('input[name="p2"]:checked');
+      const r3 = document.querySelector('input[name="p3"]:checked');
+      const r4 = document.querySelector('input[name="p4"]:checked');
+      const r5 = document.querySelector('input[name="p5"]:checked');
+
+      if (!r1 || !r2 || !r3 || !r4 || !r5) {
+        alert('Por favor responde las 5 preguntas para evaluar tu nivel.');
+        return;
+      }
+
+      const puntaje = parseInt(r1.value) + parseInt(r2.value) + parseInt(r3.value) + parseInt(r4.value) + parseInt(r5.value);
+
+      document.getElementById('trivia-preguntas').classList.add('hidden');
+      document.getElementById('trivia-resultado').classList.remove('hidden');
+
+      const titulo = document.getElementById('resultado-titulo');
+      const subtitulo = document.getElementById('resultado-subtitulo');
+
+      if (puntaje === 5) {
+        titulo.innerText = '¡Puntuación Perfecta: 5/5!';
+        subtitulo.innerText = 'Excelente dominio de los principios de nutrición deportiva y la tradición de cebada malteada en República Dominicana.';
+      } else if (puntaje >= 3) {
+        titulo.innerText = `¡Aprobado con ${puntaje}/5!`;
+        subtitulo.innerText = 'Buen conocimiento sobre la importancia de la merienda balanceada y el deporte escolar.';
+      } else {
+        titulo.innerText = `Puntuación: ${puntaje}/5`;
+        subtitulo.innerText = 'Te invitamos a repasar las fichas del recetario y volver a intentar.';
+      }
+    }
+
+    function reiniciarTrivia() {
+      document.getElementById('trivia-resultado').classList.add('hidden');
+      document.getElementById('trivia-preguntas').classList.remove('hidden');
+      const radios = document.querySelectorAll('#trivia-preguntas input[type="radio"]');
+      radios.forEach(r => r.checked = false);
+    }
+
+    function toggleMenuMobile() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    /* ======================================================== */
+    /* LOGICA: BARRA DE SIMULADOR DEMO EN ESCRITORIO           */
+    /* ======================================================== */
+    function cambiarVistaDemo(tipo) {
+      if (window.self !== window.top) return;
+
+      const mainWrapper = document.getElementById('main-web-wrapper');
+      const stage = document.getElementById('simulador-stage');
+      const frameContainer = document.getElementById('simulador-frame-container');
+      const statusBar = document.getElementById('simulador-phone-status-bar');
+      const homeBar = document.getElementById('simulador-phone-home-bar');
+      const iframe = document.getElementById('simulador-iframe');
+      const label = document.getElementById('label-demo-resolucion');
+
+      const btnMobile = document.getElementById('btn-demo-mobile');
+      const btnTablet = document.getElementById('btn-demo-tablet');
+      const btnDesktop = document.getElementById('btn-demo-desktop');
+
+      [btnMobile, btnTablet, btnDesktop].forEach(b => {
+        if (b) b.className = 'px-2.5 py-1 rounded-lg flex items-center gap-1.5 text-stone-300 hover:text-white transition-all font-medium text-[11px]';
+      });
+
+      if (tipo === 'desktop') {
+        stage.classList.add('hidden');
+        stage.classList.remove('flex');
+        mainWrapper.classList.remove('hidden');
+        if (label) label.innerText = '100% Pantalla Completa';
+        btnDesktop.className = 'px-2.5 py-1 rounded-lg flex items-center gap-1.5 bg-amber-500 text-stone-950 font-bold transition-all shadow text-[11px]';
+        document.body.style.backgroundColor = '';
+      } else {
+        mainWrapper.classList.add('hidden');
+        stage.classList.remove('hidden');
+        stage.classList.add('flex');
+        document.body.style.backgroundColor = '#140b05';
+
+        const baseUrl = window.location.href.split('?')[0].split('#')[0];
+        if (!iframe.src || iframe.src === 'about:blank' || !iframe.src.includes('embed=1')) {
+          iframe.src = baseUrl + '?embed=1';
+        }
+
+        if (tipo === 'mobile') {
+          frameContainer.className = 'phone-bezel relative bg-black overflow-hidden flex flex-col shadow-2xl transition-all duration-300';
+          frameContainer.style.width = '390px';
+          frameContainer.style.height = '820px';
+          statusBar.style.display = 'flex';
+          homeBar.style.display = 'flex';
+          if (label) label.innerText = '390 × 820 px (Smartphone)';
+          btnMobile.className = 'px-2.5 py-1 rounded-lg flex items-center gap-1.5 bg-amber-500 text-stone-950 font-bold transition-all shadow text-[11px]';
+        } else if (tipo === 'tablet') {
+          frameContainer.className = 'tablet-bezel relative bg-black overflow-hidden flex flex-col shadow-2xl transition-all duration-300';
+          frameContainer.style.width = '768px';
+          frameContainer.style.height = '900px';
+          statusBar.style.display = 'none';
+          homeBar.style.display = 'none';
+          if (label) label.innerText = '768 × 900 px (Tablet / iPad)';
+          btnTablet.className = 'px-2.5 py-1 rounded-lg flex items-center gap-1.5 bg-amber-500 text-stone-950 font-bold transition-all shadow text-[11px]';
+        }
+      }
+    }
+
+    if (window.self !== window.top || window.location.search.includes('embed=1')) {
+      const demoBar = document.getElementById('demo-device-bar');
+      if (demoBar) demoBar.remove();
+    }
+
+    /* ======================================================== */
+    /* ACCESIBILIDAD: TAMAÑO DE LETRA & MODO OSCURO             */
+    /* ======================================================== */
+    function cambiarTamanoLetra(pixels) {
+      document.getElementById('html-root').style.fontSize = pixels + 'px';
+      const bNormal = document.getElementById('btn-font-normal');
+      const bGrande = document.getElementById('btn-font-grande');
+      const bExtra = document.getElementById('btn-font-extragrande');
+
+      bNormal.className = "px-2 py-0.5 rounded-lg text-xs font-bold " + (pixels === 15 ? "bg-malta-rojo text-white" : "bg-white text-slate-700 hover:bg-blue-100");
+      bGrande.className = "px-2 py-0.5 rounded-lg text-xs font-black " + (pixels === 17.5 ? "bg-malta-rojo text-white" : "bg-white text-slate-700 hover:bg-blue-100");
+      bExtra.className = "px-2 py-0.5 rounded-lg text-xs font-black " + (pixels === 20 ? "bg-malta-rojo text-white" : "bg-white text-slate-700 hover:bg-blue-100");
+
+      tocarSonidoChime();
+    }
+
+    function aplicarTema(esOscuro) {
+      const root = document.getElementById('html-root');
+      const icon = document.getElementById('dark-icon');
+      const text = document.getElementById('dark-text');
+      const btn = document.getElementById('btn-toggle-dark');
+
+      if (esOscuro) {
+        root.classList.add('dark');
+        if (icon) icon.textContent = '☀️';
+        if (text) text.textContent = 'Claro';
+        if (btn) btn.className = 'flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-500/25 text-amber-300 hover:bg-blue-500/35 border border-amber-400/40 font-bold text-xs transition shadow-xs';
+        localStorage.setItem('maltaeduca_theme', 'dark');
+      } else {
+        root.classList.remove('dark');
+        if (icon) icon.textContent = '🌙';
+        if (text) text.textContent = 'Oscuro';
+        if (btn) btn.className = 'flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-100/60 dark:bg-stone-800 hover:bg-blue-100 border border-amber-200 text-[#002253] dark:text-blue-200 font-bold text-xs transition shadow-xs';
+        localStorage.setItem('maltaeduca_theme', 'light');
+      }
+
+      try {
+        const iframe = document.getElementById('simulador-iframe');
+        if (iframe && iframe.contentDocument) {
+          if (esOscuro) iframe.contentDocument.documentElement.classList.add('dark');
+          else iframe.contentDocument.documentElement.classList.remove('dark');
+        }
+      } catch (e) {}
+    }
+
+    function toggleTemaOscuro() {
+      const root = document.getElementById('html-root');
+      const esOscuro = !root.classList.contains('dark');
+      aplicarTema(esOscuro);
+      tocarSonidoChime();
+    }
+
+    const temaMalta = localStorage.getItem('maltaeduca_theme');
+    if (temaMalta === 'dark') {
+      aplicarTema(true);
+    } else {
+      aplicarTema(false);
+    }
+
+    /* Web Audio API Chime */
+    let audioCtxMalta = null;
+    function tocarSonidoChime() {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtxMalta) audioCtxMalta = new AudioContextClass();
+        if (audioCtxMalta.state === 'suspended') audioCtxMalta.resume();
+        const osc = audioCtxMalta.createOscillator();
+        const gain = audioCtxMalta.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(587.33, audioCtxMalta.currentTime);
+        osc.frequency.setValueAtTime(880, audioCtxMalta.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.15, audioCtxMalta.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtxMalta.currentTime + 0.35);
+        osc.connect(gain);
+        gain.connect(audioCtxMalta.destination);
+        osc.start();
+        osc.stop(audioCtxMalta.currentTime + 0.35);
+      } catch (e) {}
+    }
+
+    /* TTS Nativo */
+    let ttsMaltaActivo = null;
+    function hablarTextoMalta(texto, btnId) {
+      if (!('speechSynthesis' in window)) return;
+      const btn = document.getElementById(btnId);
+
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        if (ttsMaltaActivo) {
+          ttsMaltaActivo.classList.remove('tts-active');
+          const icon = ttsMaltaActivo.querySelector('span');
+          if (icon) icon.textContent = '🔊';
+        }
+        if (ttsMaltaActivo === btn) {
+          ttsMaltaActivo = null;
+          return;
+        }
+      }
+
+      const utterance = new SpeechSynthesisUtterance(texto);
+      utterance.lang = 'es-DO';
+      utterance.rate = 0.96;
+
+      const voces = window.speechSynthesis.getVoices();
+      const vozEs = voces.find(v => v.lang.startsWith('es'));
+      if (vozEs) utterance.voice = vozEs;
+
+      if (btn) {
+        btn.classList.add('tts-active');
+        const icon = btn.querySelector('span');
+        if (icon) icon.textContent = '⏹️';
+        ttsMaltaActivo = btn;
+      }
+
+      utterance.onend = utterance.onerror = () => {
+        if (btn) {
+          btn.classList.remove('tts-active');
+          const icon = btn.querySelector('span');
+          if (icon) icon.textContent = '🔊';
+        }
+        ttsMaltaActivo = null;
+      };
+
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function leerIntroMalta() {
+      const texto = "Bienvenido a MaltaEduca República Dominicana. Esta es una plataforma educativa comunitaria gratuita sobre nutrición activa juvenil, recetas saludables con Malta Morena y calculadoras de hidratación para ligas deportivas escolares dominicanas.";
+      hablarTextoMalta(texto, 'btn-tts-malta-intro');
+    }
+  </script>
+</body>
+</html>
